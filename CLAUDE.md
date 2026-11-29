@@ -23,10 +23,13 @@ python -m http.server 8000
 - `skills.html` - Skills display with interactive hover effects
 
 **Styling:**
-- `index.css` - All styles for the site (dark theme, #141414 background)
-- `font.otf` - Custom font for headings (CustomFont)
-- Uses Google Fonts: Cinzel, Crimson Text
-- Uses Font Awesome 6.4.0 for icons
+- `index.css` - All styles for the site (dark theme), including `@font-face` rules
+- `fonts/` - Self-hosted, Latin-subset woff2 fonts: `custom.woff2` (headings, converted from `font.otf`), Crimson Text, Inter, JetBrains Mono (essays). No Google Fonts / CDN requests.
+- Icons are inline SVGs (Font Awesome 6.4.0 free paths) with class `fa`, not the Font Awesome CSS/webfonts. To add an icon, copy its path from the `@fortawesome/fontawesome-free` `svgs/` folder.
+
+**Performance rules (keep pages fast):**
+- No render-blocking third-party CSS/JS. Keep each page's HTML small (ideally < 14KB gzipped).
+- Images go in `img/` as WebP sized to ~2x their display size, with `width`/`height` set and `loading="lazy" decoding="async"` (except the above-the-fold profile picture). Originals stay at the repo root.
 
 **Key CSS Components:**
 - `.timeline` / `.timeline-item` - Vertical timeline with left border for education/experience

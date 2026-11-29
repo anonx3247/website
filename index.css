@@ -1,6 +1,69 @@
+/* Self-hosted fonts (no third-party requests). Browsers only download a face when it's used. */
 @font-face {
     font-family: 'CustomFont';
-    src: url('font.otf') format('opentype');
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/custom.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Crimson Text';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/crimson-400.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Crimson Text';
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url('fonts/crimson-400i.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Crimson Text';
+    font-style: normal;
+    font-weight: 600 700;
+    font-display: swap;
+    src: url('fonts/crimson-700.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400 600;
+    font-display: swap;
+    src: url('fonts/inter.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400 600;
+    font-display: swap;
+    src: url('fonts/inter-greek.woff2') format('woff2');
+    unicode-range: U+0370-03FF;
+}
+@font-face {
+    font-family: 'JetBrains Mono';
+    font-style: normal;
+    font-weight: 400 500;
+    font-display: swap;
+    src: url('fonts/jbmono.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'JetBrains Mono';
+    font-style: normal;
+    font-weight: 400 500;
+    font-display: swap;
+    src: url('fonts/jbmono-greek.woff2') format('woff2');
+    unicode-range: U+0370-03FF;
+}
+
+/* Inline SVG icons (replace Font Awesome) */
+.fa {
+    display: inline-block;
+    fill: currentColor;
+    vertical-align: -0.125em;
+    overflow: visible;
 }
 
 :root {
@@ -652,7 +715,7 @@ nav a:hover {
     background: var(--bg-elev);
 }
 
-.github-link i {
+.github-link .fa {
     font-size: 0.95em;
 }
 
