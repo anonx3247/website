@@ -1,0 +1,4 @@
+*.md
+*.tex
+config.zsh
+.DS_Store
