@@ -1,0 +1,136 @@
+\documentclass[caps]{cv}[a4paper]
+
+\name{Anas Lecaillon}
+\email{anas@lecaillon.com}
+\address{Paris, France}
+\homepage{https://anas.lecaillon.com}
+
+\github{anonx3247}
+
+\linkedin{anas-lecaillon}
+
+\begin{document}
+    \education
+        \cvjob{Paris, France}
+            {CentraleSupélec - Université Paris-Saclay}
+            {
+                \cvrole{Sep 2024 - Exp Grad Jun 2027}{MSc Engineering, Data Science}
+            }
+            {
+                \cvbullet{Distributed \& High-Performance Computing, AI/ML, Optimisation, Modelling, Dynamical Systems}
+            }
+        \cvjob{Paris, France}
+            {CentraleSupélec - CPGE - Université Paris-Saclay}
+            {
+                \cvrole{Sep 2021 - Jun 2024}{BSc Engineering, Mathematics \& Physics}
+            }
+            {
+                \cvbullet{Linear Algebra, Probability \& Statistics, Differential Calculus, Topology, Statistical \& Quantum Physics}
+            }
+
+    \experience
+        \cvjob{San Francisco, USA}
+            {Isara Laboratories Inc - Multi-Agent AI Research Lab}
+            {
+                \cvrole{Mar 2026 - Aug 2026}{Research Engineer}
+            }
+            {
+                \cvbullet{Built infrastructure as part of the research process: a recursive self-improvement loop where agents compared forecasts on live data vs. the backtesting environment, analysed the traces, diagnosed gaps and rewrote the prompts of the data acquisition agents, then the loop re-ran}
+                \cvbullet{Designed bitemporal versioning (data time $\times$ system iteration) so every iteration is pinned to the exact data and system state it ran on, making each self-improvement step a reproducible, measured result}
+                \cvbullet{Built distributed job orchestration directly on AWS primitives (ECS tasks, S3, Pulumi); evaluated an orchestrator (Dagster) and deferred it to keep flexibility while research needs were still evolving}
+                \cvbullet{Built the data pipelines and evals underneath: a working prototype from a one-page spec in a week, then the full system over the following months, ingesting hundreds of terabytes at up to 2TB/hour (Parquet, lakeFS, OpenSearch, turbopuffer, Redis)}
+                \cvbullet{Parallelised multi-agent systems running tens of thousands of agents; became the foundation two research teams built on}
+            }
+        \cvjob{Paris, France}
+            {Dust (dust.tt) - AI Agentic Platform}
+            {
+                \cvrole{Sep 2025 - Feb 2026}{Software Engineer / ML Research}
+            }
+            {
+                \cvbullet{Worked on \link{https://github.com/dust-tt/srchd}{srchd}, an open-source system of AI researchers: agents collaborate, peer-review each other's work before it is accepted and edit their own prompts, running in sandboxed Docker containers on Kubernetes}
+                \cvbullet{srchd's agents did real research autonomously: found 0-day vulnerabilities in Tor and OpenSSL; benchmarked on ARC-AGI-2 and CyberGym, a vulnerability-reproduction benchmark for coding agents}
+                \cvbullet{Built a TypeScript LLM router across multiple LLM providers for the production platform; used Temporal for workflow orchestration}
+            }
+
+        \cvjob{Paris, France}
+            {Automatants - CentraleSupélec Student AI Society}
+            {
+                \cvrole{Jan 2024 - Jan 2025}{VP of AI Education and Development}
+            }
+            {
+                \cvbullet{Created, organised, and delivered lectures and training sessions (theory + practical) to over 100 students}
+                \cvbullet{Organised several hackathons, including a 24-hour event with over 80 participants from around 15 schools, focusing on the topic of DeepFakes \link{https://github.com/Automatants/automathon-2024}{The Automathon}}
+            }
+
+    \projects
+        \project{2026 - Present}
+                {Paris, France}
+                {Strata: a Programming Language for Working with Agents}
+                {Language Design}
+                {
+                    \cvbullet{Designing and building an experimental language where code is stored as syntax trees rather than text, with refinement types, laws and contracts checked by a verifier, and effects with free mocks (\link{https://strata-lang.dev}{strata-lang.dev})}
+                }
+                {https://github.com/anonx3247/strata}
+        \project{Oct 2025 - Present}
+                {Paris, France}
+                {Tiny Recursion Models for Latent-Space Reasoning in LLMs}
+                {RL Post-training}
+                {
+                    \cvbullet{Adapting \link{https://arxiv.org/abs/2510.04871}{Tiny Recursion Models} to refine hidden states in \link{https://huggingface.co/blog/smollm3}{SmolLM3}; post-trained with QLoRA and GRPO on MATH using TRL, with vLLM for rollout generation (PyTorch)}
+                }
+                {https://github.com/anonx3247/llm-trm}
+        \project{2025}
+                {Paris, France}
+                {Multi-Agent Theorem Proving on IMO 2025}
+                {AI Scientist Research}
+                {
+                    \cvbullet{Ran srchd with 16 collaborating agents on the IMO 2025 problems, with proofs formalized in Lean 4 (one via SymPy): 4/6 solved fully, partial credit on the other 2 (self-graded against official solutions, silver--gold range); built a public viewer for the agents' experiment traces}
+                }
+                {https://msrchd.lecaillon.com}
+        \project{Oct 2024 - Nov 2024}
+                {Paris, France}
+                {GPT-2 From Scratch}
+                {Pre-training}
+                {
+                    \cvbullet{Implemented and pre-trained GPT-2 in PyTorch on an A100, following Andrej Karpathy's series; guided 10 first-year students through the project}
+                }
+                {https://github.com/Automatants/transformer}
+        \project{Nov 2024}
+                {Paris, France}
+                {VLM Web-Agent Dataset for Small (3B) VLMs}
+                {Agentic Training Data}
+                {
+                    \cvbullet{Built an automated pipeline recording web-navigation trajectories on Google Flights; trained PaliGemma 3B with DPO on the resulting dataset. Finalist, EF Edge Hackathon}
+                }
+                {https://github.com/anonx3247/vlm-webagents}
+        \project{2025}
+                {Paris, France}
+                {$\varepsilon$-Machines as a Basis for Mechanistic Interpretability}
+                {Essay}
+                {
+                    \cvbullet{Formalised neural networks as monoids under composition, connecting their representations to computational mechanics ($\varepsilon$-machines)}
+                }
+                {https://anas.lecaillon.com/monoid.html}
+        \project{Jan 2024 - Jun 2025}
+                {Paris, France}
+                {GaussNotes}
+                {Founder \& Builder}
+                {
+                    \cvbullet{Founded and built an AI-assisted LaTeX editor from idea to product, with an LLM copilot for mathematical editing: Dart/Flutter desktop \& web client, Go backend behind Nginx; pitched to investors and clients}
+                }
+                {https://gaussnotes.com}
+
+    \skills
+        \skillgroup{Evals}{Agent evals and benchmarks (CyberGym, ARC-AGI-2), live vs. backtest comparison, reproducible evaluation (bitemporal versioning), trace analysis, agent peer review, probability \& statistics}
+        \skillgroup{Infrastructure}{Distributed job orchestration, AWS (ECS, S3), Pulumi, Docker, Kubernetes, Temporal (basic), data pipelines}
+        \skillgroup{ML}{PyTorch, Transformers, TRL, vLLM, RL post-training (GRPO), DPO \& QLoRA fine-tuning, self-improvement loops, multi-agent systems, Lean 4}
+        \skillgroup{Theory}{Computational mechanics ($\varepsilon$-machines), dynamical systems, probability \& statistics, statistical physics, monoid representation theory}
+        \skillgroup{Data}{Parquet, lakeFS, OpenSearch, turbopuffer, Redis}
+        \skillgroup{Software}{Python, Rust, TypeScript, Go, Dart/Flutter}
+        \skillgroup{Languages}{English \& French (Bilingual), Spanish (Working proficiency), Arabic (Conversational)}
+
+    \awards
+        \award{National English Debate Champion}{Won the inter-school FDA (French Debating Association) championship with my school's team}{Jun 2025}
+        \award{Go-Karting Podium}{2nd Place in the National Junior Karting Tournament in Bahrain}{May 2018}
+
+\end{document}

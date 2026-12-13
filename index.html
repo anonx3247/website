@@ -1,64 +1,84 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anas Lecaillon</title>
-    <link rel="preload" href="fonts/custom.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="index.css">
-</head>
-<body>
-    <h1>ANAS LECAILLON</h1>
-    <nav>
-        <a href="index.html"><svg class="fa icon" width="1.125em" height="1em" viewBox="0 0 576 512" aria-hidden="true"><path d="M575.8 255.5c0 18-15 32.1-32 32.1h-32l.7 160.2c0 2.7-.2 5.4-.5 8.1V472c0 22.1-17.9 40-40 40H456c-1.1 0-2.2 0-3.3-.1c-1.4 .1-2.8 .1-4.2 .1H416 392c-22.1 0-40-17.9-40-40V448 384c0-17.7-14.3-32-32-32H256c-17.7 0-32 14.3-32 32v64 24c0 22.1-17.9 40-40 40H160 128.1c-1.5 0-3-.1-4.5-.2c-1.2 .1-2.4 .2-3.6 .2H104c-22.1 0-40-17.9-40-40V360c0-.9 0-1.9 .1-2.8V287.6H32c-18 0-32-14-32-32.1c0-9 3-17 10-24L266.4 8c7-7 15-8 22-8s15 2 21 7L564.8 231.5c8 7 12 15 11 24z"/></svg>Home</a>
-        <a href="projects.html"><svg class="fa icon" width="1.125em" height="1em" viewBox="0 0 576 512" aria-hidden="true"><path d="M0 80C0 53.5 21.5 32 48 32h96c26.5 0 48 21.5 48 48V96H384V80c0-26.5 21.5-48 48-48h96c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48H432c-26.5 0-48-21.5-48-48V160H192v16c0 1.7-.1 3.4-.3 5L272 288h96c26.5 0 48 21.5 48 48v96c0 26.5-21.5 48-48 48H272c-26.5 0-48-21.5-48-48V336c0-1.7 .1-3.4 .3-5L144 224H48c-26.5 0-48-21.5-48-48V80z"/></svg>Projects</a>
-        <a href="experience.html"><svg class="fa icon" width="1em" height="1em" viewBox="0 0 512 512" aria-hidden="true"><path d="M184 48H328c4.4 0 8 3.6 8 8V96H176V56c0-4.4 3.6-8 8-8zm-56 8V96H64C28.7 96 0 124.7 0 160v96H192 320 512V160c0-35.3-28.7-64-64-64H384V56c0-30.9-25.1-56-56-56H184c-30.9 0-56 25.1-56 56zM512 288H320v32c0 17.7-14.3 32-32 32H224c-17.7 0-32-14.3-32-32V288H0V416c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V288z"/></svg>Experience</a>
-        <a href="education.html"><svg class="fa icon" width="1.25em" height="1em" viewBox="0 0 640 512" aria-hidden="true"><path d="M320 32c-8.1 0-16.1 1.4-23.7 4.1L15.8 137.4C6.3 140.9 0 149.9 0 160s6.3 19.1 15.8 22.6l57.9 20.9C57.3 229.3 48 259.8 48 291.9v28.1c0 28.4-10.8 57.7-22.3 80.8c-6.5 13-13.9 25.8-22.5 37.6C0 442.7-.9 448.3 .9 453.4s6 8.9 11.2 10.2l64 16c4.2 1.1 8.7 .3 12.4-2s6.3-6.1 7.1-10.4c8.6-42.8 4.3-81.2-2.1-108.7C90.3 344.3 86 329.8 80 316.5V291.9c0-30.2 10.2-58.7 27.9-81.5c12.9-15.5 29.6-28 49.2-35.7l157-61.7c8.2-3.2 17.5 .8 20.7 9s-.8 17.5-9 20.7l-157 61.7c-12.4 4.9-23.3 12.4-32.2 21.6l159.6 57.6c7.6 2.7 15.6 4.1 23.7 4.1s16.1-1.4 23.7-4.1L624.2 182.6c9.5-3.4 15.8-12.5 15.8-22.6s-6.3-19.1-15.8-22.6L343.7 36.1C336.1 33.4 328.1 32 320 32zM128 408c0 35.3 86 72 192 72s192-36.7 192-72L496.7 262.6 354.5 314c-11.1 4-22.8 6-34.5 6s-23.5-2-34.5-6L143.3 262.6 128 408z"/></svg>Education</a>
-        <a href="skills.html"><svg class="fa icon" width="1em" height="1em" viewBox="0 0 512 512" aria-hidden="true"><path d="M78.6 5C69.1-2.4 55.6-1.5 47 7L7 47c-8.5 8.5-9.4 22-2.1 31.6l80 104c4.5 5.9 11.6 9.4 19 9.4h54.1l109 109c-14.7 29-10 65.4 14.3 89.6l112 112c12.5 12.5 32.8 12.5 45.3 0l64-64c12.5-12.5 12.5-32.8 0-45.3l-112-112c-24.2-24.2-60.6-29-89.6-14.3l-109-109V104c0-7.5-3.5-14.5-9.4-19L78.6 5zM19.9 396.1C7.2 408.8 0 426.1 0 444.1C0 481.6 30.4 512 67.9 512c18 0 35.3-7.2 48-19.9L233.7 374.3c-7.8-20.9-9-43.6-3.6-65.1l-61.7-61.7L19.9 396.1zM512 144c0-10.5-1.1-20.7-3.2-30.5c-2.4-11.2-16.1-14.1-24.2-6l-63.9 63.9c-3 3-7.1 4.7-11.3 4.7H352c-8.8 0-16-7.2-16-16V102.6c0-4.2 1.7-8.3 4.7-11.3l63.9-63.9c8.1-8.1 5.2-21.8-6-24.2C388.7 1.1 378.5 0 368 0C288.5 0 224 64.5 224 144l0 .8 85.3 85.3c36-9.1 75.8 .5 104 28.7L429 274.5c49-23 83-72.8 83-130.5zM56 432a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z"/></svg>Skills</a>
-        <a href="https://msrchd.lecaillon.com"><svg class="fa icon" width="0.875em" height="1em" viewBox="0 0 448 512" aria-hidden="true"><path d="M288 0H160 128C110.3 0 96 14.3 96 32s14.3 32 32 32V196.8c0 11.8-3.3 23.5-9.5 33.5L10.3 406.2C3.6 417.2 0 429.7 0 442.6C0 480.9 31.1 512 69.4 512H378.6c38.3 0 69.4-31.1 69.4-69.4c0-12.8-3.6-25.4-10.3-36.4L329.5 230.4c-6.2-10.1-9.5-21.7-9.5-33.5V64c17.7 0 32-14.3 32-32s-14.3-32-32-32H288zM192 196.8V64h64V196.8c0 23.7 6.6 46.9 19 67.1L309.5 320h-171L173 263.9c12.4-20.2 19-43.4 19-67.1z"/></svg>Experiments</a>
-    </nav>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anas Lecaillon</title>
+<link rel="preload" href="fonts/fira-code-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="index.css"></head><body>
+<header><b><a href="index.html">Anas Lecaillon</a></b><nav><a href="cv.html">cv</a><a href="https://github.com/anonx3247">github</a></nav></header>
+<main class="wrap">
+<section class="hero">
+<img src="img/anas.webp" width="144" height="144" alt="Anas Lecaillon" fetchpriority="high">
+<div><h1>Anas Lecaillon</h1>
+<p class="role">AI Research Engineer</p>
+<p class="intro">I build large-scale multi-agent systems, and I'm moving toward fundamental AI research: interpretability, and the theory of how models compute.</p>
+<div class="social">
+<a href="https://github.com/anonx3247"><svg class="fa" width="0.9688em" height="1em" viewBox="0 0 496 512" aria-hidden="true"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg> github</a>
+<a href="https://linkedin.com/in/anas-lecaillon"><svg class="fa" width="0.875em" height="1em" viewBox="0 0 448 512" aria-hidden="true"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg> linkedin</a>
+<a href="https://x.com/anonx3247"><svg class="fa" width="1em" height="1em" viewBox="0 0 512 512" aria-hidden="true"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg> x</a>
+<a href="mailto:anas@lecaillon.com"><svg class="fa" width="1em" height="1em" viewBox="0 0 512 512" aria-hidden="true"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg> email</a>
+<a href="cv.pdf"><svg class="fa" width="1em" height="1em" viewBox="0 0 512 512" aria-hidden="true"><path d="M288 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 242.7-73.4-73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l128-128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L288 274.7 288 32zM64 352c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-101.5 0-45.3 45.3c-25 25-65.5 25-90.5 0L165.5 352 64 352zm368 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></svg> cv.pdf</a>
+</div></div>
+<figure class="gh"><div id="gh"></div><figcaption id="gh-total">GitHub activity</figcaption></figure>
+</section>
+<section class="section" id="projects"><h2>Now building</h2>
+<div class="featured">
+<div><h3>Strata</h3><p class="muted">A strongly and statically typed, compiled, opinionated programming language.</p>
+<ul><li>Constraints, invariants and rules should be compiler-enforced. Proofs are better than tests, and automatic proofs are better still.</li>
+<li>Explicit over hidden: pure functions are visibly pure, side effects are immediately visible, and concurrency is structured and easy to follow.</li>
+<li>Performance when you want it: manual memory management, and a compiler that translates what is written and suggests optimisations rather than making them.</li>
+<li>Built for agentic programming, which is a force multiplier only so far as we trust what it does: code stays legible, context stays typed and backed by proofs, and the tooling is fast enough for agents to climb error messages until the code is done.</li>
+<li>A small, legible standard library instead of frameworks built on frameworks.</li></ul>
+<p class="muted">Pre-alpha: a rebuild is under way.</p>
+<div class="links"><a href="https://strata-lang.dev">strata-lang.dev →</a><a href="https://strata-lang.dev/about">how it was built →</a><a href="https://github.com/anonx3247/strata">github →</a></div></div>
+<pre><span class="keyword">type</span> <span class="type">Tree</span>[<span class="type">T</span>] =
+  | <span class="type">Leaf</span>
+  | <span class="type">Node</span> { <span class="field">left</span>: <span class="type">Tree</span>[<span class="type">T</span>], <span class="field">value</span>: <span class="type">T</span>, <span class="field">right</span>: <span class="type">Tree</span>[<span class="type">T</span>] }
 
-    <img fetchpriority="high" src="img/anas.webp" width="180" height="180" alt="Profile Picture" class="profile-img">
-    <p class="tagline">Engineering &middot; Entrepreneurship &middot; AI Research</p>
-    <p class="intro">Building with multi-agent systems, reasoning, and tools that make hard problems tractable. Currently researching agent collaboration in stealth.</p>
+<span class="keyword">fn</span> <span class="fn">mirror</span>[<span class="type">T</span>](_tree: <span class="type">Tree</span>[<span class="type">T</span>]) -&gt; <span class="type">Tree</span>[<span class="type">T</span>] {
+  <span class="keyword">match</span> _tree {
+    <span class="type">Leaf</span> =&gt; <span class="type">Leaf</span>,
+    <span class="type">Node</span> { <span class="field">left</span>, <span class="field">value</span>, right } =&gt; <span class="type">Node</span> {
+      <span class="field">left</span>: <span class="fn">mirror</span>(right),
+      <span class="field">value</span>,
+      <span class="field">right</span>: <span class="fn">mirror</span>(left),
+    },
+  }
+}
 
-    <div class="social-links">
-        <a href="https://github.com/anonx3247" class="link" aria-label="GitHub">
-            <svg class="fa" width="0.9688em" height="1em" viewBox="0 0 496 512" aria-hidden="true"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
-        </a>
-        <a href="https://linkedin.com/in/anas-lecaillon" class="link" aria-label="LinkedIn">
-            <svg class="fa" width="0.875em" height="1em" viewBox="0 0 448 512" aria-hidden="true"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg>
-        </a>
-        <a href="https://twitter.com/anonx3247" class="link" aria-label="Twitter">
-            <svg class="fa" width="1em" height="1em" viewBox="0 0 512 512" aria-hidden="true"><path d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"/></svg>
-        </a>
-        <a href="mailto:anas@lecaillon.com" class="link" aria-label="Email">
-            <svg class="fa" width="1em" height="1em" viewBox="0 0 512 512" aria-hidden="true"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg>
-        </a>
-    </div>
-
-    <div class="highlights">
-        <a href="experience.html" class="highlight">
-            <div class="highlight-label">Currently</div>
-            <div class="highlight-title">AI Research &amp; Eng</div>
-            <div class="highlight-sub">Stealth Startup &middot; Multi-agent systems</div>
-        </a>
-        <a href="projects.html" class="highlight">
-            <div class="highlight-label">Building</div>
-            <div class="highlight-title">srchd &amp; TRM-LLM</div>
-            <div class="highlight-sub">Reasoning, search, latent-space loops</div>
-        </a>
-        <a href="education.html" class="highlight">
-            <div class="highlight-label">Studying</div>
-            <div class="highlight-title">CentraleSupélec</div>
-            <div class="highlight-sub">MSc Engineering, Data Science</div>
-        </a>
-    </div>
-
-    <div class="github-chart-container">
-        <div class="github-chart-label">GitHub activity</div>
-        <img loading="lazy" decoding="async" src="https://ghchart.rshah.org/c9a76a/anonx3247" alt="GitHub Contribution Graph" class="github-chart">
-    </div>
-</body>
-</html>
+<span class="comment">/// Mirroring twice gives the tree back.</span>
+<span class="keyword">law</span> <span class="fn">mirror_twice</span>[<span class="type">T</span>](tree: <span class="type">Tree</span>[<span class="type">T</span>])
+  <span class="keyword">holds</span> <span class="fn">mirror</span>(<span class="fn">mirror</span>(tree)) == tree</pre>
+</div></section>
+<section class="section"><h2>Projects</h2>
+<article class="project">
+<figure class=""><img src="img/srchd-shot.webp" alt="srchd" loading="lazy" decoding="async"></figure>
+<div><h3>srchd</h3><div class="meta">2025 – 2026 · Dust</div><p>An open-source system of AI researchers. Agents collaborate, peer-review each other's work before it is accepted, and edit their own prompts, running in sandboxed containers on Kubernetes. Its agents found 0-day vulnerabilities in Tor and OpenSSL, and it was benchmarked on ARC-AGI-2 and CyberGym.</p><div class="tags">TypeScript · Multi-agent systems · Kubernetes · Evals</div><div class="links"><a href="https://github.com/dust-tt/srchd">github →</a><a href="https://www.youtube.com/watch?v=9OjcAYsncpw">talk →</a></div></div>
+</article>
+<article class="project">
+<figure class="diagram"><img src="img/imo-problems.webp" alt="Multi-agent theorem proving on IMO 2025" loading="lazy" decoding="async"></figure>
+<div><h3>Multi-agent theorem proving on IMO 2025</h3><div class="meta">2025</div><p>srchd applied to the six IMO 2025 problems, with teams of collaborating agents formalizing their proofs in Lean 4. Four problems solved fully and partial credit on the other two, between silver and gold standard when graded against the official solutions.</p><div class="tags">Lean 4 · Multi-agent systems · Reasoning</div><div class="links"><a href="imo/index.html">results &amp; proofs →</a></div></div>
+</article>
+<article class="project">
+<figure class="diagram"><img src="img/trm-arch.webp" alt="TRM-LLM" loading="lazy" decoding="async"></figure>
+<div><h3>TRM-LLM</h3><div class="meta">2025 – present</div><p>Latent-space reasoning: adapting Tiny Recursion Models to refine the hidden states of SmolLM3, post-trained with QLoRA and GRPO on MATH using TRL, with vLLM generating rollouts.</p><div class="tags">PyTorch · TRL · vLLM · GRPO · QLoRA</div><div class="links"><a href="https://github.com/anonx3247/llm-trm">github →</a></div></div>
+</article>
+<article class="project">
+<figure class=""><img src="img/gaussnotes-app.webp" alt="GaussNotes" loading="lazy" decoding="async"></figure>
+<div><h3>GaussNotes</h3><div class="meta">2024 – 2025 · founder</div><p>The startup I founded: a math and physics notepad for writing technical documents without fighting LaTeX. A block-based editor (theorems, abstracts, math blocks), real-time equation rendering and an AI copilot for math editing, on desktop, mobile and web.</p><div class="tags">Dart/Flutter · Go · LLMs</div><div class="links"><a href="https://gaussnotes.com">website →</a><a href="https://www.youtube.com/watch?v=uuSHqmF1FF4">demo →</a></div></div>
+</article>
+<article class="project">
+<figure class=""><img src="img/vlm-dataset.webp" alt="VLM web-agent dataset" loading="lazy" decoding="async"></figure>
+<div><h3>VLM web-agent dataset</h3><div class="meta">2024</div><p>An automated pipeline that records web-navigation trajectories on Google Flights, and a PaliGemma 3B fine-tune trained with DPO on the resulting dataset. Finalist at the EF AI Edge Hackathon.</p><div class="tags">Python · Playwright · PaliGemma · DPO</div><div class="links"><a href="https://github.com/anonx3247/vlm-webagents">github →</a></div></div>
+</article>
+<article class="project">
+<figure class="diagram"><img src="img/gpt2-arch.webp" alt="GPT-2 from scratch" loading="lazy" decoding="async"></figure>
+<div><h3>GPT-2 from scratch</h3><div class="meta">2024</div><p>GPT-2 implemented and pre-trained in PyTorch on an A100, following Andrej Karpathy's series, while guiding first-year students at Automatants through the project.</p><div class="tags">PyTorch · Transformers · Pre-training</div><div class="links"><a href="https://github.com/Automatants/transformer">github →</a></div></div>
+</article>
+</section>
+<section class="section" id="writing"><h2>Writing</h2>
+<div class="post"><h3><a href="monoid.html">ε-Machines: the basis of mechanistic interpretability</a></h3><div class="meta">2025 · essay</div><p>Treats neural networks as monoids under composition and connects their irreducible representations to Crutchfield–Shalizi ε-machines, arguing these give canonical, minimal computational structures.</p></div>
+<div class="post"><h3><a href="criticality-swarm.html">Criticality-inducing training for LLM swarms</a></h3><div class="meta">2025 · design doc</div><p>An RL program (GRPO, shared LoRA) for a leaderless 64-agent swarm trained near the critical regime, to test whether critical dynamics are computationally useful.</p></div>
+</section>
+</main>
+<footer><div class="wrap">Anas Lecaillon · <a href="mailto:anas@lecaillon.com">anas@lecaillon.com</a></div></footer>
+<script src="gh.js" defer></script>
+</body></html>

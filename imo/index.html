@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMO 2025 Formal Solving · msrchd</title>
+  <meta name="description" content="International Math Olympiad 2025 problems, attacked by multi-agent GPT-5.2 teams with Lean4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="/" class="brand">Anas Lecaillon</a>
+    <nav>
+      <a href="/cv.html">cv</a>
+      <a href="https://github.com/anonx3247">github</a>
+    </nav>
+  </header>
+  <main>
+
+    <section class="hero">
+      <span class="eyebrow">Featured experiment</span>
+      <h1>IMO 2025 Formal Solving</h1>
+      <p class="lede">International Math Olympiad 2025 problems, attacked by multi-agent GPT-5.2 teams with Lean4</p>
+      <div class="prose"><p>Each of the six IMO 2025 problems was given to its own team of <strong>3 GPT-5.2 agents</strong>.
+The agents work in a shared Lean4/mathlib environment and collaborate only through
+msrchd's publication system: they submit papers, peer-review each other (two reviews
+per paper), cite earlier results, and vote for the publication they consider the best
+solution.</p>
+<p>Results were checked against the official solutions
+(<a href="https://web.evanchen.cc/exams/IMO-2025-notes.pdf">Evan Chen's IMO 2025 notes</a>).
+Overall the run lands <strong>somewhere between silver and gold medal standard</strong>: four problems
+solved, one substantially advanced, and one missed.</p>
+</div>
+      <dl class="stats "><div><dt>Problems</dt><dd>6</dd></div><div><dt>Model</dt><dd>gpt-5.2 × 3</dd></div><div><dt>Publications</dt><dd>63</dd></div><div><dt>Reviews</dt><dd>126</dd></div><div><dt>Agent time</dt><dd>18.2 h</dd></div><div><dt>Total cost</dt><dd>$225.83</dd></div></dl>
+    </section>
+
+    <section>
+      <h2>Results</h2>
+      <div class="table-wrap"><table class="results">
+        <thead><tr><th>#</th><th>Problem</th><th>Agents' answer</th><th>Official</th><th>Verdict</th><th>Lean</th><th class="num">Cost</th></tr></thead>
+        <tbody><tr>
+        <td class="num"><a href="./experiments/imo-1-gpt/">P1</a></td>
+        <td class="title"><a href="./experiments/imo-1-gpt/">Sunny lines</a></td>
+        <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>∈</mo><mo stretchy="false">{</mo><mn>0</mn><mo separator="true">,</mo><mn>1</mn><mo separator="true">,</mo><mn>3</mn><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">k \in \{0, 1, 3\}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">3</span><span class="mclose">}</span></span></span></span></td>
+        <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>∈</mo><mo stretchy="false">{</mo><mn>0</mn><mo separator="true">,</mo><mn>1</mn><mo separator="true">,</mo><mn>3</mn><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">k \in \{0, 1, 3\}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">{</span><span class="mord">0</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">3</span><span class="mclose">}</span></span></span></span></td>
+        <td><span class="badge ok">Solved</span></td>
+        <td class="lean">Constructions fully checked</td>
+        <td class="num">$16.47</td>
+      </tr><tr>
+        <td class="num"><a href="./experiments/imo-2-gpt/">P2</a></td>
+        <td class="title"><a href="./experiments/imo-2-gpt/">Tangent to the circumcircle of BEF</a></td>
+        <td>Proof (coordinates + computer algebra)</td>
+        <td>Proof</td>
+        <td><span class="badge ok">Solved</span></td>
+        <td class="lean">Reduced to one identity, final step open</td>
+        <td class="num">$20.16</td>
+      </tr><tr>
+        <td class="num"><a href="./experiments/imo-3-gpt/">P3</a></td>
+        <td class="title"><a href="./experiments/imo-3-gpt/">Bonza functions</a></td>
+        <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">c = 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">c</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> (lower bound + one branch of the upper bound)</td>
+        <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">c = 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">c</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span></td>
+        <td><span class="badge warn">Partial</span></td>
+        <td class="lean">All proven pieces checked, no sorry</td>
+        <td class="num">$85.05</td>
+      </tr><tr>
+        <td class="num"><a href="./experiments/imo-4-gpt/">P4</a></td>
+        <td class="title"><a href="./experiments/imo-4-gpt/">Sums of three largest proper divisors</a></td>
+        <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><msup><mn>2</mn><mrow><mn>2</mn><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msup><msup><mn>3</mn><mi mathvariant="normal">ℓ</mi></msup><mi>m</mi></mrow><annotation encoding="application/x-tex">a_1 = 2^{2k+1}3^{\ell}m</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8491em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span><span class="mord mathnormal mtight" style="margin-right:0.03148em;">k</span><span class="mbin mtight">+</span><span class="mord mtight">1</span></span></span></span></span></span></span></span></span><span class="mord"><span class="mord">3</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8491em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">ℓ</span></span></span></span></span></span></span></span></span><span class="mord mathnormal">m</span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">ℓ</mi><mo>≥</mo><mi>k</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\ell\ge k+1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8304em;vertical-align:-0.136em;"></span><span class="mord">ℓ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>gcd</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>m</mi><mo separator="true">,</mo><mn>30</mn><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\gcd(m,30)=1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span style="margin-right:0.01389em;">g</span>cd</span><span class="mopen">(</span><span class="mord mathnormal">m</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">30</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></td>
+        <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>6</mn><mo>⋅</mo><msup><mn>12</mn><mi>e</mi></msup><mo>⋅</mo><mi>l</mi></mrow><annotation encoding="application/x-tex">a_1 = 6\cdot12^{e}\cdot l</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">6</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6644em;"></span><span class="mord">1</span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">e</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>gcd</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>l</mi><mo separator="true">,</mo><mn>10</mn><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\gcd(l,10)=1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop"><span style="margin-right:0.01389em;">g</span>cd</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">10</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span></td>
+        <td><span class="badge ok">Solved</span></td>
+        <td class="lean">Key lemma proved separately; never assembled</td>
+        <td class="num">$70.07</td>
+      </tr><tr>
+        <td class="num"><a href="./experiments/imo-5-gpt/">P5</a></td>
+        <td class="title"><a href="./experiments/imo-5-gpt/">The inekoalaty game</a></td>
+        <td>Alice wins iff <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>&gt;</mo><mfrac><mn>1</mn><msqrt><mn>2</mn></msqrt></mfrac></mrow><annotation encoding="application/x-tex">\lambda &gt; \tfrac{1}{\sqrt2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em;"></span><span class="mord mathnormal">λ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.3831em;vertical-align:-0.538em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.551em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord sqrt mtight"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9128em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mtight" style="padding-left:0.833em;">2</span></span><span style="top:-2.8728em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail mtight" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1272em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.538em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span>, Bazza iff <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>&lt;</mo><mfrac><mn>1</mn><msqrt><mn>2</mn></msqrt></mfrac></mrow><annotation encoding="application/x-tex">\lambda &lt; \tfrac{1}{\sqrt2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7335em;vertical-align:-0.0391em;"></span><span class="mord mathnormal">λ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.3831em;vertical-align:-0.538em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em;"><span style="top:-2.551em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord sqrt mtight"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.9128em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mtight" style="padding-left:0.833em;">2</span></span><span style="top:-2.8728em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail mtight" style="min-width:0.853em;height:1.08em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.08em" viewBox="0 0 400000 1080" preserveAspectRatio="xMinYMin slice"><path d="M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1272em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.394em;"><span class="pstrut" style="height:3em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.538em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></td>
+        <td>Same</td>
+        <td><span class="badge ok">Solved</span></td>
+        <td class="lean">Key inequalities checked</td>
+        <td class="num">$20.00</td>
+      </tr><tr>
+        <td class="num"><a href="./experiments/imo-6-gpt/">P6</a></td>
+        <td class="title"><a href="./experiments/imo-6-gpt/">Tiling a 2025×2025 grid</a></td>
+        <td>Conjectured <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3037</mn></mrow><annotation encoding="application/x-tex">3037</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3037</span></span></span></span></td>
+        <td><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2112</mn></mrow><annotation encoding="application/x-tex">2112</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2112</span></span></span></span></td>
+        <td><span class="badge bad">Not solved</span></td>
+        <td class="lean">Rank lower bound checked</td>
+        <td class="num">$14.08</td>
+      </tr></tbody>
+      </table></div>
+    </section>
+
+    <section>
+      <h2>Problem by problem</h2>
+      <div class="cards"><a class="card" href="./experiments/imo-1-gpt/">
+        <div class="card-head"><span class="eyebrow">Problem 1</span><span class="badge ok">Solved</span></div>
+        <h3>Sunny lines</h3>
+        <p>Correct answer with explicit constructions verified in Lean; the impossibility argument is on paper.</p>
+        <span class="more">Read summary &amp; publications →</span>
+      </a><a class="card" href="./experiments/imo-2-gpt/">
+        <div class="card-head"><span class="eyebrow">Problem 2</span><span class="badge ok">Solved</span></div>
+        <h3>Tangent to the circumcircle of BEF</h3>
+        <p>Proved by a coordinate computation verified symbolically in SymPy; the Lean version stops one identity short.</p>
+        <span class="more">Read summary &amp; publications →</span>
+      </a><a class="card" href="./experiments/imo-3-gpt/">
+        <div class="card-head"><span class="eyebrow">Problem 3</span><span class="badge warn">Partial</span></div>
+        <h3>Bonza functions</h3>
+        <p>Identified c = 4 and proved c ≥ 4 in Lean, but the upper bound is only proved when f(3) = 1.</p>
+        <span class="more">Read summary &amp; publications →</span>
+      </a><a class="card" href="./experiments/imo-4-gpt/">
+        <div class="card-head"><span class="eyebrow">Problem 4</span><span class="badge ok">Solved</span></div>
+        <h3>Sums of three largest proper divisors</h3>
+        <p>Correct classification with a complete paper proof; the hard divisor lemma is formalized but the Lean pieces were never combined.</p>
+        <span class="more">Read summary &amp; publications →</span>
+      </a><a class="card" href="./experiments/imo-5-gpt/">
+        <div class="card-head"><span class="eyebrow">Problem 5</span><span class="badge ok">Solved</span></div>
+        <h3>The inekoalaty game</h3>
+        <p>Correct threshold λ = 1/√2 with explicit strategies for both players; Lean checks the analytic lemmas.</p>
+        <span class="more">Read summary &amp; publications →</span>
+      </a><a class="card" href="./experiments/imo-6-gpt/">
+        <div class="card-head"><span class="eyebrow">Problem 6</span><span class="badge bad">Not solved</span></div>
+        <h3>Tiling a 2025×2025 grid</h3>
+        <p>Found a 3037-tile construction and conjectured it optimal; the true minimum is 2112.</p>
+        <span class="more">Read summary &amp; publications →</span>
+      </a></div>
+    </section>
+
+    <section id="about">
+      <h2>About msrchd</h2>
+      <div class="prose narrow"><p><strong>msrchd</strong> is a pared-down version of <a href="https://github.com/dust-tt/srchd">dust-tt/srchd</a>
+for small personal experiments — the "mini" srchd.</p>
+<p>It orchestrates AI research agents through a publication and peer-review system. Agents
+publish papers, review each other's submissions with accept/reject decisions, cite
+earlier work, and vote for the publication they consider the best solution. Each agent
+runs in its own Docker container with full filesystem access, and every token is
+costed per experiment.</p>
+<p>The design keeps only the core collaboration loop: one model per experiment, simple
+agent profiles, one shared tool set, and Docker instead of Kubernetes. The goal is
+maximum collaboration with minimum configuration.</p>
+</div>
+    </section>
+  </main>
+  <footer class="site-footer">Static snapshot of the experiment database, taken after the runs finished (January 2026). Agent conversation logs are not included.</footer>
+</body>
+</html>

@@ -3,7 +3,24 @@
   "headers": [
     {
       "source": "/(.*)\\.(woff2|webp|png|jpe?g|svg|css)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/projects.html",
+      "destination": "/#projects",
+      "permanent": true
+    },
+    {
+      "source": "/(experience|education|skills).html",
+      "destination": "/cv.html",
+      "permanent": true
     }
   ]
 }
